@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 340" fill="none">
+  <defs>
+    <linearGradient id="bg4" x1="0" y1="0" x2="320" y2="340" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2D1B36"/>
+      <stop offset="100%" stop-color="#512E4D"/>
+    </linearGradient>
+    <radialGradient id="aura4" cx="0.5" cy="0.45" r="0.45">
+      <stop offset="0%" stop-color="#F7B2AD" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#F7B2AD" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="320" height="340" fill="url(#bg4)"/>
+  <circle cx="160" cy="150" r="120" fill="url(#aura4)"/>
+  <!-- Kraft paper bouquet wrap -->
+  <path d="M98 175 L222 175 L178 308 L142 308 Z" fill="#D4A373" opacity="0.9"/>
+  <path d="M115 175 L205 175 L168 292 L152 292 Z" fill="#E6B88A" opacity="0.85"/>
+  <path d="M142 252 Q160 264 178 252" stroke="#F48C84" stroke-width="5" stroke-linecap="round"/>
+  <!-- Sophia Spray Roses -->
+  <g transform="translate(132, 138)">
+    <circle cx="0" cy="0" r="24" fill="#F48C84"/>
+    <circle cx="-6" cy="-4" r="16" fill="#F7B2AD"/>
+    <circle cx="5" cy="4" r="12" fill="#FAD2CE"/>
+    <circle cx="0" cy="0" r="6" fill="#E8746C"/>
+  </g>
+  <g transform="translate(184, 132)">
+    <circle cx="0" cy="0" r="22" fill="#F48C84"/>
+    <circle cx="5" cy="-5" r="15" fill="#F7B2AD"/>
+    <circle cx="-3" cy="4" r="10" fill="#FAD2CE"/>
+    <circle cx="0" cy="0" r="5" fill="#E8746C"/>
+  </g>
+  <g transform="translate(158, 102)">
+    <circle cx="0" cy="0" r="20" fill="#F7B2AD"/>
+    <circle cx="-4" cy="-3" r="13" fill="#FAD2CE"/>
+    <circle cx="0" cy="0" r="5" fill="#F48C84"/>
+  </g>
+  <!-- Tana Daisies -->
+  <g transform="translate(106, 154)">
+    <circle cx="0" cy="-10" r="5" fill="#FFFDF7"/>
+    <circle cx="9" cy="-4" r="5" fill="#FFFDF7"/>
+    <circle cx="6" cy="8" r="5" fill="#FFFDF7"/>
+    <circle cx="-6" cy="8" r="5" fill="#FFFDF7"/>
+    <circle cx="-9" cy="-4" r="5" fill="#FFFDF7"/>
+    <circle cx="0" cy="0" r="5" fill="#F6C85F"/>
+  </g>
+  <g transform="translate(210, 158)">
+    <circle cx="0" cy="-10" r="5" fill="#FFFDF7"/>
+    <circle cx="9" cy="-4" r="5" fill="#FFFDF7"/>
+    <circle cx="6" cy="8" r="5" fill="#FFFDF7"/>
+    <circle cx="-6" cy="8" r="5" fill="#FFFDF7"/>
+    <circle cx="-9" cy="-4" r="5" fill="#FFFDF7"/>
+    <circle cx="0" cy="0" r="5" fill="#F6C85F"/>
+  </g>
+</svg>

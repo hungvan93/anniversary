@@ -1,0 +1,279 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-sans);
+  --font-serif: var(--font-serif);
+  --font-script: var(--font-script);
+}
+
+:root {
+  --paper-cream: #fdf7f2;
+  --dusty-rose-bg: #f6e2e3;
+  --dusty-rose-deep: #c46674;
+  --rose-ink: #3d1f2c;
+  --rose-muted: #7a4c5e;
+  --bronze-hairline: #c99d8e;
+}
+
+/* Tactile Cotton Paper Grain Overlay */
+.paper-grain {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180' viewBox='0 0 180 180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)' opacity='0.55'/%3E%3C/svg%3E");
+  opacity: 0.048;
+  mix-blend-mode: multiply;
+}
+
+/* Matte Cotton-Paper Botanical Card */
+.glass-pink-bling,
+.paper-matte-card {
+  background: linear-gradient(
+    160deg,
+    rgba(255, 251, 247, 0.92) 0%,
+    rgba(250, 236, 237, 0.88) 100%
+  );
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid rgba(196, 146, 134, 0.42);
+  box-shadow: 0 8px 24px rgba(74, 34, 48, 0.08);
+}
+
+/* Airy Translucent Vellum Note (de-boxified editorial surface) */
+.vellum-note {
+  background: linear-gradient(
+    158deg,
+    rgba(255, 252, 248, 0.78) 0%,
+    rgba(250, 236, 237, 0.64) 100%
+  );
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(201, 157, 142, 0.28);
+  box-shadow: 0 18px 42px rgba(61, 31, 44, 0.1);
+}
+
+/* Airy Moonlit Silk Note for Chapter 3 */
+.vellum-moon-note {
+  background: linear-gradient(
+    155deg,
+    rgba(62, 25, 43, 0.68) 0%,
+    rgba(40, 15, 28, 0.78) 100%
+  );
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 190, 210, 0.26);
+  box-shadow: 0 16px 36px rgba(18, 6, 12, 0.34);
+}
+
+/* Translucent Blush Washi Tape for Scattered Scrapbook */
+.washi-tape {
+  background: linear-gradient(
+    90deg,
+    rgba(235, 182, 190, 0.68) 0%,
+    rgba(247, 216, 209, 0.76) 50%,
+    rgba(232, 174, 184, 0.66) 100%
+  );
+  backdrop-filter: blur(2px);
+  -webkit-backdrop-filter: blur(2px);
+  box-shadow: 0 2px 6px rgba(74, 34, 48, 0.08);
+}
+
+/* Soft Radial Watercolor Edge Feather Mask (reaches 0 alpha strictly inside inscribed circle) */
+.watercolor-edge-mask {
+  mask-image: radial-gradient(
+    circle at 50% 50%,
+    #000 36%,
+    rgba(0, 0, 0, 0.65) 54%,
+    transparent 69%
+  );
+  -webkit-mask-image: radial-gradient(
+    circle at 50% 50%,
+    #000 36%,
+    rgba(0, 0, 0, 0.65) 54%,
+    transparent 69%
+  );
+}
+
+/* Matte Plum Velvet Card for Theater & Moonlit Chapter */
+.glass-petal {
+  background: linear-gradient(
+    155deg,
+    rgba(66, 29, 46, 0.86) 0%,
+    rgba(46, 19, 32, 0.92) 100%
+  );
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(220, 174, 162, 0.36);
+  box-shadow: 0 10px 28px rgba(24, 8, 16, 0.28);
+}
+
+/* Archival Cotton Stationery Parchment */
+.glass-parchment {
+  background: linear-gradient(
+    165deg,
+    #fffcf8 0%,
+    #faefef 100%
+  );
+  border: 1px solid rgba(196, 146, 134, 0.48);
+  box-shadow: 0 10px 26px rgba(74, 34, 48, 0.1);
+}
+
+/* Editorial Matte Dusty-Rose Primary Button */
+.btn-editorial-rose {
+  background: linear-gradient(135deg, #ce7381 0%, #b45766 100%);
+  border: 1px solid rgba(255, 250, 246, 0.4);
+  color: #fffdf9;
+  box-shadow: 0 8px 22px rgba(138, 58, 72, 0.26);
+  transition: transform 0.18s cubic-bezier(0.16, 1, 0.3, 1), background 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn-editorial-rose:hover {
+  background: linear-gradient(135deg, #c26573 0%, #a54857 100%);
+  box-shadow: 0 10px 26px rgba(138, 58, 72, 0.34);
+}
+
+/* Vinyl Micro-Grooves Pattern + Deep Plum Backing */
+.vinyl-grooves {
+  background-image:
+    repeating-radial-gradient(
+      circle at center,
+      rgba(255, 214, 227, 0.11) 0px,
+      rgba(255, 214, 227, 0.11) 1px,
+      transparent 1px,
+      transparent 6px
+    ),
+    linear-gradient(135deg, #521f3b 0%, #311022 55%, #1d0814 100%);
+}
+
+/* 3D Card Flip Utilities */
+.perspective-1000 {
+  perspective: 1100px;
+}
+
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+
+.backface-hidden {
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+.rotate-y-180 {
+  transform: rotateY(180deg);
+}
+
+/* Brushed Bronze & Dusty Rose FM Slider */
+input[type="range"].fm-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+input[type="range"].fm-slider::-webkit-slider-runnable-track {
+  height: 7px;
+  border-radius: 9999px;
+  background: linear-gradient(
+    90deg,
+    rgba(220, 178, 168, 0.45) 0%,
+    rgba(201, 109, 123, 0.65) 50%,
+    rgba(210, 168, 114, 0.55) 100%
+  );
+  border: 1px solid rgba(180, 125, 118, 0.4);
+}
+
+input[type="range"].fm-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  margin-top: -7px;
+  height: 20px;
+  width: 20px;
+  border-radius: 9999px;
+  background: radial-gradient(circle at 35% 35%, #fffcf8 0%, #d98a95 75%, #b45766 100%);
+  border: 1.5px solid #fffcf8;
+  box-shadow: 0 2px 8px rgba(92, 34, 48, 0.35);
+}
+
+/* Subtle custom scroll inside 390x844 stage */
+.stage-scroll::-webkit-scrollbar {
+  width: 4px;
+}
+
+.stage-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.stage-scroll::-webkit-scrollbar-thumb {
+  background: rgba(180, 87, 102, 0.28);
+  border-radius: 9999px;
+}
+
+@keyframes petalDrift {
+  0% {
+    transform: translate3d(0, -10vh, 0) rotate(0deg);
+    opacity: 0;
+  }
+  12% {
+    opacity: var(--petal-opacity, 0.72);
+  }
+  85% {
+    opacity: var(--petal-opacity, 0.72);
+  }
+  100% {
+    transform: translate3d(var(--drift-x, 38px), 920px, 0) rotate(var(--drift-rot, 240deg));
+    opacity: 0;
+  }
+}
+
+@keyframes tapPopBurst {
+  0% {
+    transform: translate3d(0, 0, 0) scale(0.4) rotate(0deg);
+    opacity: 1;
+  }
+  100% {
+    transform: translate3d(var(--tx, 20px), var(--ty, -36px), 0) scale(1.12) rotate(var(--trot, 80deg));
+    opacity: 0;
+  }
+}
+
+@keyframes marqueeLeft {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+@keyframes marqueeRight {
+  0% {
+    transform: translate3d(-50%, 0, 0);
+  }
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.animate-marquee-left {
+  animation: marqueeLeft 88s linear infinite;
+}
+
+.animate-marquee-right {
+  animation: marqueeRight 96s linear infinite;
+}
+
+.animate-petal-drift {
+  animation: petalDrift var(--dur, 14s) linear infinite;
+  animation-delay: var(--delay, 0s);
+}
+
+.animate-tap-pop {
+  animation: tapPopBurst 0.85s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-petal-drift,
+  .animate-tap-pop,
+  .animate-marquee-left,
+  .animate-marquee-right {
+    animation: none !important;
+  }
+}

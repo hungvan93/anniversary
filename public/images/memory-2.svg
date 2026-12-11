@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 340" fill="none">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="320" y2="340" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E1833"/>
+      <stop offset="60%" stop-color="#35254A"/>
+      <stop offset="100%" stop-color="#533457"/>
+    </linearGradient>
+    <radialGradient id="lamp2" cx="0.5" cy="0.35" r="0.45">
+      <stop offset="0%" stop-color="#F6C85F" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#F6C85F" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="320" height="340" fill="url(#bg2)"/>
+  <circle cx="160" cy="115" r="110" fill="url(#lamp2)"/>
+  <!-- Rainy window frame -->
+  <rect x="44" y="34" width="232" height="196" rx="16" stroke="#E6B88A" stroke-opacity="0.45" stroke-width="2" fill="#181126" fill-opacity="0.45"/>
+  <line x1="160" y1="34" x2="160" y2="230" stroke="#E6B88A" stroke-opacity="0.3" stroke-width="1.5"/>
+  <line x1="44" y1="132" x2="276" y2="132" stroke="#E6B88A" stroke-opacity="0.3" stroke-width="1.5"/>
+  <!-- Raindrops -->
+  <line x1="85" y1="56" x2="78" y2="76" stroke="#FFFDF7" stroke-opacity="0.45" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="125" y1="88" x2="118" y2="108" stroke="#FFFDF7" stroke-opacity="0.35" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="210" y1="62" x2="203" y2="84" stroke="#FFFDF7" stroke-opacity="0.45" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="238" y1="154" x2="231" y2="176" stroke="#FFFDF7" stroke-opacity="0.4" stroke-width="1.5" stroke-linecap="round"/>
+  <!-- Two warm tea cups -->
+  <rect x="30" y="252" width="260" height="88" rx="14" fill="#2A1B38"/>
+  <rect x="92" y="218" width="42" height="36" rx="8" fill="#FFFDF7"/>
+  <rect x="184" y="218" width="42" height="36" rx="8" fill="#F7B2AD"/>
+  <path d="M106 206 Q113 194 106 184" stroke="#FFFDF7" stroke-opacity="0.6" stroke-width="2" stroke-linecap="round"/>
+  <path d="M198 206 Q205 194 198 184" stroke="#F7B2AD" stroke-opacity="0.7" stroke-width="2" stroke-linecap="round"/>
+  <!-- Tiny Tana daisy on table -->
+  <circle cx="160" cy="244" r="5" fill="#F6C85F"/>
+  <circle cx="152" cy="244" r="4" fill="#FFFDF7"/>
+  <circle cx="168" cy="244" r="4" fill="#FFFDF7"/>
+  <circle cx="160" cy="236" r="4" fill="#FFFDF7"/>
+  <circle cx="160" cy="252" r="4" fill="#FFFDF7"/>
+</svg>

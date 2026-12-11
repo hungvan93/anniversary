@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 340" fill="none">
+  <defs>
+    <linearGradient id="sky1" x1="0" y1="0" x2="320" y2="340" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3B234A"/>
+      <stop offset="55%" stop-color="#8B4E6B"/>
+      <stop offset="100%" stop-color="#F7B2AD"/>
+    </linearGradient>
+    <radialGradient id="sun1" cx="0.5" cy="0.45" r="0.35">
+      <stop offset="0%" stop-color="#FFFDF7" stop-opacity="0.95"/>
+      <stop offset="55%" stop-color="#F6C85F" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#F7B2AD" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="320" height="340" fill="url(#sky1)"/>
+  <circle cx="160" cy="145" r="95" fill="url(#sun1)"/>
+  <path d="M0 245 Q80 218 160 242 T320 232 L320 340 L0 340 Z" fill="#2A1735" opacity="0.72"/>
+  <path d="M0 278 Q110 254 205 276 T320 268 L320 340 L0 340 Z" fill="#1A1226" opacity="0.9"/>
+  <!-- Couple silhouette -->
+  <circle cx="145" cy="216" r="11" fill="#1A1226"/>
+  <path d="M133 272 C133 242 157 242 157 272 Z" fill="#1A1226"/>
+  <circle cx="174" cy="222" r="10" fill="#241634"/>
+  <path d="M163 272 C163 245 186 245 186 272 Z" fill="#241634"/>
+  <!-- Floating Sophia petals -->
+  <ellipse cx="62" cy="82" rx="9" ry="5" transform="rotate(-25 62 82)" fill="#F7B2AD" opacity="0.85"/>
+  <ellipse cx="256" cy="96" rx="8" ry="4.5" transform="rotate(20 256 96)" fill="#FFFDF7" opacity="0.8"/>
+  <circle cx="94" cy="288" r="4" fill="#F6C85F" opacity="0.9"/>
+  <circle cx="235" cy="296" r="3.5" fill="#F7B2AD" opacity="0.9"/>
+</svg>
