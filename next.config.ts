@@ -5,9 +5,7 @@ const nextConfig: NextConfig = {
   images: {
     unoptimized: true,
   },
-  // Khớp với tên repository trên GitHub (hungvan93/anniversary)
-  // (Nếu sau này dùng custom domain hoặc username.github.io thì xóa dòng basePath này đi)
-  basePath: "/anniversary",
+  // Đã gỡ basePath để deploy chạy trực tiếp tại domain gốc (vd: https://xxx.vercel.app/)
   turbopack: {
     rules: {
       "*.css": {
